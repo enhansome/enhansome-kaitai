@@ -432,11 +432,11 @@
                     "id": 49662222,
                     "language": "Java",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-27T15:52:51Z",
-                    "open_issues": 978,
+                    "last_commit": "2026-11-28T15:41:01Z",
+                    "open_issues": 972,
                     "owner": "oracle",
                     "repo": "graal",
-                    "stars": 21766,
+                    "stars": 21765,
                     "topics": [
                       "aot",
                       "compiler",
@@ -495,7 +495,7 @@
             "id": 54845016,
             "language": "Kaitai Struct",
             "license": null,
-            "last_commit": "2026-11-24T17:16:12Z",
+            "last_commit": "2026-11-28T13:42:38Z",
             "open_issues": 429,
             "owner": "kaitai-io",
             "repo": "kaitai_struct_formats",
@@ -689,8 +689,8 @@
             "id": 87614942,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-26T09:59:54Z",
-            "open_issues": 7,
+            "last_commit": "2026-11-27T17:24:35Z",
+            "open_issues": 8,
             "owner": "kaitai-io",
             "repo": "kaitai_struct_go_runtime",
             "stars": 89,
@@ -762,8 +762,8 @@
             "id": 52151623,
             "language": "Java",
             "license": "MIT",
-            "last_commit": "2026-11-26T10:37:25Z",
-            "open_issues": 16,
+            "last_commit": "2026-11-28T12:42:34Z",
+            "open_issues": 17,
             "owner": "kaitai-io",
             "repo": "kaitai_struct_java_runtime",
             "stars": 52,
@@ -1164,7 +1164,7 @@
             "open_issues": 40,
             "owner": "construct",
             "repo": "construct",
-            "stars": 1024,
+            "stars": 1025,
             "topics": []
           },
           "first_seen": "2026-08-28T18:57:44.212Z"
@@ -1462,11 +1462,11 @@
                 "id": 21329550,
                 "language": "C",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-27T16:36:23Z",
+                "last_commit": "2026-11-28T14:47:14Z",
                 "open_issues": 2,
                 "owner": "wireshark",
                 "repo": "wireshark",
-                "stars": 10342,
+                "stars": 10358,
                 "topics": [
                   "packet-capture",
                   "stratoshark",
@@ -1519,7 +1519,7 @@
                 "open_issues": 96,
                 "owner": "cgsecurity",
                 "repo": "testdisk",
-                "stars": 2704,
+                "stars": 2705,
                 "topics": [
                   "datacarving",
                   "datarecovery",
@@ -1547,7 +1547,7 @@
                 "open_issues": 40,
                 "owner": "construct",
                 "repo": "construct",
-                "stars": 1024,
+                "stars": 1025,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:57:44.212Z"
@@ -1583,7 +1583,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T16:55:41.400Z",
+    "last_updated": "2026-11-28T15:46:27.118Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Kaitai Struct tools and resources",
