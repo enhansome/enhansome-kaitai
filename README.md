@@ -6,7 +6,7 @@ A curated list of Kaitai Struct tools and resources
 
 ## Compiler
 
-* Kaitai Struct: compiler to translate .ksy => .cpp / .cs / .dot / .java / .js / .php / .pm / .py / .rb ([Repository](https://github.com/kaitai-io/kaitai_struct_compiler) ⭐ 672 | 🐛 82 | 🌐 Scala | 📅 2026-11-26, [Releases](https://github.com/kaitai-io/kaitai_struct_compiler/releases) ⭐ 672 | 🐛 82 | 🌐 Scala | 📅 2026-11-26)
+* Kaitai Struct: compiler to translate .ksy => .cpp / .cs / .dot / .java / .js / .php / .pm / .py / .rb ([Repository](https://github.com/kaitai-io/kaitai_struct_compiler) ⭐ 671 | 🐛 82 | 🌐 Scala | 📅 2026-11-26, [Releases](https://github.com/kaitai-io/kaitai_struct_compiler/releases) ⭐ 671 | 🐛 82 | 🌐 Scala | 📅 2026-11-26)
 * [nimitai](https://github.com/sealmove/nimitai) ⭐ 19 | 🐛 0 | 🌐 Nim | 📅 2020-11-18: The compiler implemented as macro in Nimlang (.ksy => Nim AST)
 * [kaitaigo](https://github.com/cugu/kaitaigo) ⚠️ Archived: alternative compiler to translate .ksy => .go, written in Golang
 
@@ -46,7 +46,7 @@ format specifications to be used.
 
 #### Docker images
 
-* [`registry.gitlab.com/kaitaistructcompile.py/kaitai_struct_python_docker:latest`](https://gitlab.com/kaitaiStructCompile.py/kaitai_struct_python_docker) - an image with [CPython](https://www.python.org/downloads/), [GraalVM](https://github.com/oracle/graal/releases) ⭐ 21,765 | 🐛 972 | 🌐 Java | 📅 2026-11-28, [GraalPython](https://github.com/oracle/graalpython) ⭐ 1,658 | 🐛 94 | 🌐 Python | 📅 2026-11-27, KSC, python runtime, `kaitaiStructCompile.py`, and its CLI backend. Unstable versions of the software are used. Currently Debian-based, but sometimes this will be migrated to Alpine.
+* [`registry.gitlab.com/kaitaistructcompile.py/kaitai_struct_python_docker:latest`](https://gitlab.com/kaitaiStructCompile.py/kaitai_struct_python_docker) - an image with [CPython](https://www.python.org/downloads/), [GraalVM](https://github.com/oracle/graal/releases) ⭐ 21,767 | 🐛 967 | 🌐 Java | 📅 2026-11-29, [GraalPython](https://github.com/oracle/graalpython) ⭐ 1,658 | 🐛 94 | 🌐 Python | 📅 2026-11-29, KSC, python runtime, `kaitaiStructCompile.py`, and its CLI backend. Unstable versions of the software are used. Currently Debian-based, but sometimes this will be migrated to Alpine.
 * [`davefr/kaitai-ksc`](https://hub.docker.com/r/davefr/kaitai-ksc) — Kaitai Struct compiler in a container ([Repository](https://github.com/anonymousatc/kaitai-ksc) ⭐ 0 | 🐛 5 | 🌐 Dockerfile | 📅 2018-09-03)
 * [`blacktop/kaitai`](https://hub.docker.com/r/blacktop/kaitai/)
 * [`librespace/kaitai`](https://hub.docker.com/r/librespace/kaitai) — docker image of the kaitaistruct-compiler used in the Libre Space Foundation Database
@@ -68,7 +68,7 @@ format specifications to be used.
 
 ## Help, Documentation & Community
 
-* [Kaitai Struct Documentation](https://doc.kaitai.io/) ([Repository](https://github.com/kaitai-io/kaitai_struct_doc) ⭐ 19 | 🐛 10 | 🌐 CSS | 📅 2026-04-25, [Github Pages](https://github.com/kaitai-io/doc-kaitai-io.github.io) ⭐ 2 | 🐛 0 | 🌐 HTML | 📅 2026-04-25)
+* [Kaitai Struct Documentation](https://doc.kaitai.io/) ([Repository](https://github.com/kaitai-io/kaitai_struct_doc) ⭐ 19 | 🐛 10 | 🌐 CSS | 📅 2026-11-28, [Github Pages](https://github.com/kaitai-io/doc-kaitai-io.github.io) ⭐ 2 | 🐛 0 | 🌐 HTML | 📅 2026-11-28)
 * [Stackoverflow](https://stackoverflow.com/questions/tagged/kaitai-struct)
 * [Gitter channel](https://app.gitter.im/#/room/#kaitai_struct_Lobby:gitter.im)
 * [Official Twitter account](https://twitter.com/kaitai_io)
@@ -145,7 +145,7 @@ format specifications to be used.
 
 ### File Grammars
 
-* [Wireshark dissectors](https://github.com/wireshark/wireshark/tree/master/epan/dissectors) ⭐ 10,358 | 🐛 2 | 🌐 C | 📅 2026-11-28 - Parsers for Wireshark
+* [Wireshark dissectors](https://github.com/wireshark/wireshark/tree/master/epan/dissectors) ⭐ 10,375 | 🐛 2 | 🌐 C | 📅 2026-11-29 - Parsers for Wireshark
 * [Sleuth Kit file system grammars](https://github.com/sleuthkit/sleuthkit/tree/develop/tsk/fs) ⭐ 3,206 | 🐛 501 | 🌐 C | 📅 2026-11-25 - Grammars for different file systems
 * [TestDisk grammars](https://github.com/cgsecurity/testdisk/tree/master/src) ⭐ 2,705 | 🐛 96 | 🌐 C | 📅 2026-11-15 - Grammars used by TestDisk and PhotoRec
 * [Construct formats](https://github.com/construct/construct/tree/master/deprecated_gallery) ⭐ 1,025 | 🐛 40 | 🌐 Python | 📅 2025-04-22 - Parser for different file formats for the python construct package
@@ -157,4 +157,4 @@ format specifications to be used.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
